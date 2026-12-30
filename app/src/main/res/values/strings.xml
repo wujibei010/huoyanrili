@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">倒数日历</string>
+    <string name="widget_name">倒数日历小组件</string>
+    <string name="widget_description">在桌面查看最近一个倒计时的剩余天数</string>
+    <string name="widget_empty_title">还没有倒数</string>
+    <string name="widget_empty_hint">打开应用，添加一个日子吧</string>
+    <string name="widget_default_title">我的倒数日</string>
+    <string name="widget_unit_days">天</string>
+    <string name="widget_past_prefix">已过去</string>
+    <string name="widget_today">就是今天</string>
+    <string name="widget_tap_hint">点击打开应用</string>
+    <string name="weather_title">天气</string>
+    <string name="weather_no_future">仅支持今日实况与过去 366 天历史天气，不提供未来预报</string>
+    <string name="widget_list_name">倒数日历 · 多个倒数</string>
+    <string name="widget_list_description">一次显示多个倒数日与剩余天数</string>
+    <string name="weather_widget_name">倒数日历 · 今日天气</string>
+    <string name="weather_widget_description">在桌面查看今日实况天气</string>
+    <string name="weather_widget_hint">点击打开天气</string>
+    <string name="festival_widget_name">倒数日历 · 下一个节日</string>
+    <string name="festival_widget_description">在桌面查看最近的节日还有多少天</string>
+    <string name="birthday_widget_name">倒数日历 · 生日倒数</string>
+    <string name="birthday_widget_description">在桌面查看距离下次生日还有多少天</string>
+    <string name="nav_countdown">倒数日</string>
+    <string name="nav_festival">节日</string>
+    <string name="nav_weather">天气</string>
+    <string name="nav_solar_term">节气</string>
+    <string name="nav_settings">设置</string>
+    <string name="solar_term_title">二十四节气</string>
+    <string name="settings_title">设置</string>
+    <string name="festival_title">节日</string>
+</resources>

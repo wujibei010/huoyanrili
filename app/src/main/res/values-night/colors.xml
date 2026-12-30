@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="widget_surface">@color/widget_surface_dark</color>
+    <color name="widget_title_text">@color/widget_title_text_dark</color>
+    <color name="widget_muted_text">@color/widget_muted_text_dark</color>
+    <color name="widget_accent">@color/widget_accent_dark</color>
+</resources>
